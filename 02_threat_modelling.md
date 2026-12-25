@@ -9,7 +9,7 @@ sum:
 near:
   - { u: "software/20_ml_system_design", t: "Software: ML system design", w: "The drawing you start from." }
   - { u: "inference/09_serving_and_middleware", t: "Inference: Serving", w: "The parts of a real model service." }
-  - { u: "agents/03_anatomy_of_agents", t: "Agents: Anatomy", w: "Where the boundaries run in an agent." }
+  - { u: "agents/03_anatomy_of_an_agent", t: "Agents: Anatomy", w: "Where the boundaries run in an agent." }
 quiz:
   - { q: "What is a trust boundary?", a: "A line at which the level of trust changes: from the internet to your server, from a user's text to your prompt, from a container to the host. Data that crosses it has to be checked." }
   - { q: "Which letter of STRIDE is it when a user reads another user's chat history?", a: "I, information disclosure. The cause is often E or a missing permission check, but the damage is that information reaches the wrong person." }

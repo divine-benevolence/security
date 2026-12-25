@@ -111,7 +111,7 @@
     {%- endif %}
     {%- if page.near %}
       <section class="near" id="from-the-other-guides"><h2 id="near-h">From the other guides</h2><ul>
-      {%- for n in page.near %}<li><a href="https://divine-benevolence.github.io/{{ n.u }}"><b>{{ n.t }}</b><span>{{ n.w }}</span></a></li>{% endfor %}</ul></section>
+      {%- for n in page.near %}<li><a href="{% unless n.u contains "://" %}https://divine-benevolence.github.io/{% endunless %}{{ n.u }}"><b>{{ n.t }}</b><span>{{ n.w }}</span></a></li>{% endfor %}</ul></section>
     {%- endif %}
     {%- if page.src %}
       <section class="refs" id="sources-for-this-page"><h2 id="refs-h">Sources for this page</h2><ol>

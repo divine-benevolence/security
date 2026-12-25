@@ -8,7 +8,7 @@ sum:
   - "Machines need identities too: short-lived ones from the platform, not passwords in a file."
 near:
   - { u: "software/18_security_best_practices", t: "Software: Security best practices", w: "Login in the context of a web application." }
-  - { u: "daybreak", t: "Daybreak", w: "A small app that has to keep a token safe on a Mac." }
+  - { u: "https://github.com/divine-benevolence/daybreak", t: "Daybreak", w: "A small app that has to keep a token safe on a Mac." }
 quiz:
   - { q: "Why does each password need its own salt?", a: "Without it, equal passwords have equal hashes, and an attacker can prepare one table for all users. With a salt every hash must be attacked separately." }
   - { q: "A false login page looks perfect. Why does a passkey protect you, although you were fooled?", a: "The browser, not you, decides which key to use, and it goes by the real name of the site. For the false name there is no key." }

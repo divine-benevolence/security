@@ -8,7 +8,7 @@ sum:
   - "Real boundaries lie outside the model: the user's own rights, allow lists, sandboxes, confirmation before anything that cannot be undone."
 near:
   - { u: "agents/19_safety_and_security", t: "Agents: Safety and security", w: "Guard rails in a complete agent." }
-  - { u: "agents/06_tools_and_function_calling", t: "Agents: Tools", w: "What a tool is, and how it gets its rights." }
+  - { u: "agents/06_tools_mcp_and_skills", t: "Agents: Tools", w: "What a tool is, and how it gets its rights." }
   - { u: "language-modelling/37_agents_and_tool_use", t: "Language Modelling: Agents", w: "MCP and tool calling from the model's side." }
   - { u: "evals/", t: "Evals", w: "Measuring how often an attack succeeds." }
 quiz:

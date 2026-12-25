@@ -9,7 +9,7 @@ sum:
 near:
   - { u: "software/07_api_design_and_rest", t: "Software: API design", w: "How to build the thing that this chapter protects." }
   - { u: "design-patterns/", t: "Design Patterns", w: "Where a check belongs so that nobody can forget it." }
-  - { u: "agents/06_tools_and_function_calling", t: "Agents: Tools", w: "The API that a model calls." }
+  - { u: "agents/06_tools_mcp_and_skills", t: "Agents: Tools", w: "The API that a model calls." }
 quiz:
   - { q: "Why do placeholders help against SQL injection, when escaping quotes by hand does not?", a: "With placeholders the database receives the command and the data separately. The data is never read as part of the command. Escaping by hand tries to foresee every trick and sooner or later misses one." }
   - { q: "Your chat interface shows the model's answer as HTML. What can go wrong?", a: "The answer may contain a script or an image whose address carries the conversation to someone else's server. Show it as text, or clean it with a strict allow list, and set a content security policy." }
