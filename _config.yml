@@ -1,0 +1,25 @@
+title: "Security"
+description: "Cybersecurity from the ground up, for people who build and run machine learning: threat models, cryptography, identity, networks, containers and the supply chain, then model files, attacks on models, prompt injection and privacy, and what to do on the day it happens. Written from the side of the defender, with code that ran."
+baseurl: "/security"
+url: "https://divine-benevolence.github.io"
+repo: "https://github.com/divine-benevolence/security"
+edition: "December 2026"
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+include:
+  - README.md
+exclude:
+  - tools/
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - CLAUDE.md

@@ -1,0 +1,95 @@
+prelude: |
+  import warnings; warnings.filterwarnings("ignore")
+  import hashlib, hmac, os, secrets
+cats:
+  - { id: th, name: "Threat" }
+  - { id: lk, name: "Lock: prevents" }
+  - { id: li, name: "Limit: contains" }
+  - { id: ey, name: "Eye: notices" }
+  - { id: id, name: "Identity" }
+  - { id: ru, name: "Rule or list" }
+groups:
+  - { name: Thinking }
+  - { name: Fingerprints }
+  - { name: Encryption }
+  - { name: Identity }
+  - { name: Permission }
+  - { name: Network }
+  - { name: Web }
+  - { name: Machines }
+  - { name: Supply chain }
+  - { name: Models }
+  - { name: Agents, d: "Agents and prompts" }
+  - { name: Privacy }
+  - { name: Bad day }
+els:
+  - { s: Ci, name: CIA triad, g: 0, c: ru, u: /01_what_to_protect, d: "Confidentiality, integrity, availability. Every incident hurts at least one." }
+  - { s: Ri, name: Risk, g: 0, c: ru, u: /01_what_to_protect, d: "Likelihood times damage. Reduce, move, avoid or accept it.", x: "print('expected loss per year:', 0.5 * 40_000)" }
+  - { s: Tm, name: Threat model, g: 0, c: ru, u: /02_threat_modelling, d: "A drawing, its boundaries, and six questions for each arrow." }
+  - { s: St, name: STRIDE, g: 0, c: ru, u: /02_threat_modelling, d: "Spoofing, tampering, repudiation, information disclosure, denial of service, elevation of privilege." }
+  - { s: Dd, name: Defence in depth, g: 0, c: li, u: /03_how_attacks_unfold, d: "Several layers that fail for different reasons.", x: "print(f'{(1 - 0.8) ** 3:.1%} get past three layers of 80%')" }
+  - { s: Br, name: Blast radius, g: 0, c: li, u: /03_how_attacks_unfold, d: "What is lost if this one thing is lost?" }
+  - { s: Sh, name: SHA-256, g: 1, c: lk, u: /04_hashes, d: "A fingerprint of 32 bytes for data of any size.", x: "print(hashlib.sha256(b'model v7').hexdigest()[:32])" }
+  - { s: Hm, name: HMAC, g: 1, c: lk, u: /04_hashes, d: "A fingerprint that needs a key.", x: "t = hmac.new(b'k' * 32, b'job done', 'sha256').digest()\nprint(hmac.compare_digest(t, hmac.new(b'k' * 32, b'job fail', 'sha256').digest()))" }
+  - { s: Rn, name: secrets, g: 1, c: lk, u: /04_hashes, d: "Random numbers that nobody can predict.", x: "print(len(secrets.token_urlsafe(32)), 'characters,', 32 * 8, 'bits')" }
+  - { s: Co, name: Collision, g: 1, c: th, u: /04_hashes, d: "Two files with one fingerprint. Possible for MD5 and SHA-1, not for SHA-256." }
+  - { s: Pr, name: Prediction, g: 1, c: th, u: /04_hashes, d: "Guessing the next random number from the ones before.", x: "import random\nrandom.seed(7); a = random.random(); random.seed(7)\nprint(a == random.random())" }
+  - { s: Ae, name: AES-GCM, g: 2, c: lk, u: /05_encryption, d: "Hides data and notices every change.", x: "from cryptography.hazmat.primitives.ciphers.aead import AESGCM\nb = AESGCM(AESGCM.generate_key(256)); n = os.urandom(12)\nprint(b.decrypt(n, b.encrypt(n, b'weights', None), None))" }
+  - { s: Cc, name: ChaCha20-Poly1305, g: 2, c: lk, u: /05_encryption, d: "The same without special processor instructions. On phones and in WireGuard." }
+  - { s: Nr, name: Nonce reuse, g: 2, c: th, u: /05_encryption, d: "The same nonce twice gives away the difference of two messages." }
+  - { s: Ev, name: Envelope, g: 2, c: li, u: /05_encryption, d: "A data key for the data, a master key for the data key." }
+  - { s: Kx, name: X25519, g: 2, c: lk, u: /06_public_keys, d: "Two strangers agree on a secret in public.", x: "from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey as K\na, b = K.generate(), K.generate()\nprint(a.exchange(b.public_key()) == b.exchange(a.public_key()))" }
+  - { s: Mk, name: ML-KEM, g: 2, c: lk, u: /06_public_keys, y: 2024, d: "Key exchange for the time after quantum computers.", x: "from cryptography.hazmat.primitives.asymmetric.mlkem import MLKEM768PrivateKey as K\nk = K.generate(); s, c = k.public_key().encapsulate()\nprint(k.decapsulate(c) == s, len(c), 'bytes')" }
+  - { s: Tl, name: TLS 1.3, g: 2, c: lk, u: /07_tls, y: 2018, d: "Key exchange, certificate and encryption in one round trip.", x: "import ssl\nc = ssl.create_default_context()\nprint(c.minimum_version.name, c.verify_mode.name, c.check_hostname)" }
+  - { s: Pw, name: Argon2id, g: 3, c: lk, u: /08_identity, d: "A slow hash for passwords.", x: "import argon2\nh = argon2.PasswordHasher().hash('correct horse')\nprint(h[:31], argon2.PasswordHasher().verify(h, 'correct horse'))" }
+  - { s: Pk, name: Passkey, g: 3, c: id, u: /08_identity, d: "A key pair per website. Does not work on a false one." }
+  - { s: Mf, name: Second factor, g: 3, c: id, u: /08_identity, d: "Something you have, besides something you know. Codes can be passed on to a thief, passkeys cannot." }
+  - { s: Ph, name: Phishing, g: 3, c: th, u: /08_identity, d: "A false page or message that asks for a real secret." }
+  - { s: Wi, name: Workload identity, g: 3, c: id, u: /08_identity, d: "The platform vouches for a program. No key on the disk." }
+  - { s: Ce, name: Certificate, g: 3, c: id, u: /07_tls, d: "A name and a public key, signed by an authority." }
+  - { s: Lp, name: Least privilege, g: 4, c: li, u: /09_permissions, y: 1975, d: "Only what is needed, only as long as needed." }
+  - { s: Bo, name: Broken access control, g: 4, c: th, u: /09_permissions, d: "Number one of the OWASP Top 10. A forgotten question: is this yours?" }
+  - { s: Jw, name: JWT, g: 4, c: id, u: /09_permissions, d: "A signed note with an end, a recipient and a purpose. Readable by anyone.", x: "import jwt\nt = jwt.encode({'sub': 'ann', 'aud': 'api'}, 'k' * 32, 'HS256')\nprint(jwt.decode(t, 'k' * 32, algorithms=['HS256'], audience='api')['sub'])" }
+  - { s: Cd, name: Confused deputy, g: 4, c: th, u: /09_permissions, d: "Large rights at the service of a stranger's wish." }
+  - { s: Rb, name: RBAC, g: 4, c: li, u: /09_permissions, d: "Rights belong to roles, people have roles." }
+  - { s: Fw, name: Segment, g: 5, c: li, u: /10_networks, d: "Separate networks with few allowed paths." }
+  - { s: Zt, name: Zero trust, g: 5, c: id, u: /10_networks, d: "Being inside proves nothing." }
+  - { s: Eg, name: Egress control, g: 5, c: li, u: /10_networks, d: "Who may talk to the outside? Most thefts need a way out." }
+  - { s: Op, name: Open port, g: 5, c: th, u: /10_networks, d: "A service on 0.0.0.0 without login. Found within hours." }
+  - { s: Sf, name: SSRF, g: 5, c: th, u: /10_networks, d: "Your server fetches an address only it can reach.", x: "import ipaddress\nprint([ipaddress.ip_address(a).is_global for a in ('169.254.169.254', '10.0.0.7', '1.1.1.1')])" }
+  - { s: In, name: Injection, g: 6, c: th, u: /11_web, d: "Data that is read as a command." }
+  - { s: Pa, name: Parameters, g: 6, c: lk, u: /11_web, d: "Command and data on separate ways.", x: "import sqlite3\nprint(sqlite3.connect(':memory:').execute('SELECT ?', (\"x' OR '1'='1\",)).fetchone())" }
+  - { s: Xs, name: XSS, g: 6, c: th, u: /11_web, d: "Foreign text that runs in other people's browsers.", x: "import html\nprint(html.escape('<script>steal()</script>'))" }
+  - { s: Cs, name: CSP, g: 6, c: li, u: /11_web, d: "A header that says what a page may load." }
+  - { s: Rl, name: Rate limit, g: 6, c: li, u: /11_web, d: "How often, how much, at what cost. Count tokens, not requests." }
+  - { s: Pt, name: Patching, g: 7, c: lk, u: /12_containers, d: "Known holes are now the most common way in: 31 percent of break-ins in 2025." }
+  - { s: Nu, name: No root, g: 7, c: li, u: /12_containers, d: "A normal user, a read-only disk, no extra rights." }
+  - { s: Sb, name: Sandbox, g: 7, c: li, u: /12_containers, d: "A kernel of its own for code you do not trust: gVisor, Firecracker, a virtual machine." }
+  - { s: Sm, name: Secret manager, g: 7, c: li, u: /13_secrets, d: "Hands out keys, records it, replaces them." }
+  - { s: Ss, name: Secret scanning, g: 7, c: ey, u: /13_secrets, d: "Finds keys in code before others do.", x: "import re\nprint(re.findall(r'\\bAKIA[0-9A-Z]{16}\\b', 'key = AKIAIOSFODNN7EXAMPLE'))" }
+  - { s: Lo, name: Lock file, g: 8, c: lk, u: /14_supply_chain, d: "Every package, version and hash. Updates become decisions." }
+  - { s: Cw, name: Cooldown, g: 8, c: lk, u: /14_supply_chain, d: "Nothing younger than three days." }
+  - { s: Ty, name: Typosquat, g: 8, c: th, u: /14_supply_chain, d: "A package with nearly the right name. Also names that a language model invented." }
+  - { s: Sg, name: Sigstore, g: 8, c: id, u: /06_public_keys, d: "Sign with a login, a key for ten minutes, and a public log." }
+  - { s: Sl, name: SLSA, g: 8, c: ru, u: /14_supply_chain, d: "Levels for proof of how something was built." }
+  - { s: Bm, name: SBOM, g: 8, c: ey, u: /14_supply_chain, d: "The list of ingredients. Answers: do we have that anywhere?" }
+  - { s: Pi, name: Pickle, g: 9, c: th, u: /15_model_files, d: "A model file that is a program.", x: "import pickle, pickletools\nd = pickle.dumps(print)\nprint([o.name for o, _, _ in pickletools.genops(d)][-3:])" }
+  - { s: Sa, name: safetensors, g: 9, c: lk, u: /15_model_files, d: "A header and numbers. Nothing to run.", x: "import numpy as np\nfrom safetensors.numpy import save\nprint(save({'w': np.zeros(2, 'float32')})[8:40])" }
+  - { s: Ad, name: Adversarial example, g: 9, c: th, u: /16_attacks_on_models, y: 2013, d: "A tiny, targeted change that flips the answer." }
+  - { s: Bd, name: Backdoor, g: 9, c: th, u: /16_attacks_on_models, d: "A trigger learned from prepared data. In our net 28 examples were enough." }
+  - { s: Ex, name: Extraction, g: 9, c: th, u: /16_attacks_on_models, d: "Copying a model by asking it." }
+  - { s: Pj, name: Prompt injection, g: 10, c: th, u: /17_prompt_injection, y: 2022, d: "Text that gives orders to a model. First on OWASP's list." }
+  - { s: Tf, name: Trifecta, g: 10, c: ru, u: /17_prompt_injection, y: 2025, d: "Private data, foreign text, a way out. Never all three." }
+  - { s: Hc, name: Confirmation, g: 10, c: li, u: /17_prompt_injection, d: "A person sees the exact action before it happens." }
+  - { s: Al, name: Allow list, g: 10, c: li, u: /17_prompt_injection, d: "Only named addresses, tools and commands.", x: "from urllib.parse import urlsplit\nok = {'docs.example'}\nprint([urlsplit(u).hostname in ok for u in ('https://docs.example/a', 'https://docs.example.evil.io/a')])" }
+  - { s: Du, name: Two models, g: 10, c: li, u: /17_prompt_injection, d: "One plans and never reads foreign text. The other reads and has no tools." }
+  - { s: Dp, name: Differential privacy, g: 11, c: lk, u: /18_privacy, y: 2006, d: "Noise with a guarantee for each single person." }
+  - { s: Re, name: Re-identification, g: 11, c: th, u: /18_privacy, d: "Postcode, birthday and sex are often enough." }
+  - { s: Mi, name: Membership inference, g: 11, c: th, u: /16_attacks_on_models, d: "Was this person in the training data?" }
+  - { s: Mn, name: Data minimization, g: 11, c: li, u: /18_privacy, d: "What was never collected cannot leak." }
+  - { s: Gd, name: GDPR, g: 11, c: ru, u: /b_names, y: 2018, d: "Personal data in the EU. Purpose, deletion, 72 hours." }
+  - { s: Lg, name: Audit log, g: 12, c: ey, u: /19_noticing, d: "Who did what to which object, when, from where, allowed or not." }
+  - { s: Ho, name: Honeytoken, g: 12, c: ey, u: /19_noticing, d: "Bait. Whoever touches it does not belong here." }
+  - { s: Ir, name: Incident plan, g: 12, c: ru, u: /20_responding, d: "One page: who decides, how we talk, first moves, who must be told." }
+  - { s: Bk, name: Backup, g: 12, c: li, u: /20_responding, d: "Three copies, two kinds, one elsewhere, one that cannot be deleted. Tried." }
+  - { s: Ke, name: KEV, g: 12, c: ru, u: /b_names, d: "The list of holes that are being exploited right now. Patch these first." }

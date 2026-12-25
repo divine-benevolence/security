@@ -1,0 +1,14 @@
+short: Security
+brand: Security
+key: se
+default_theme: day
+themes: [[day, Banknote], [sepia, Sepia], [night, Night], [signature, Vault], [blueprint, Blueprint], [phosphor, Phosphor], [amber, Amber], [neon, Neon]]
+fonts: "https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Fira+Code:wght@400;500;600&display=swap"
+prose_a: Crimson
+prose_b: Franklin
+prev: Previous
+next: Next
+ten_title: Told to a ten-year-old
+search_hint: "Search: TLS, nonce, pickle, prompt injection, passkey…"
+glossary_url: /glossary
+colophon: "Set in Zilla Slab and Crimson Pro. The line patterns are guilloches, as on banknotes, and are drawn by a few sines in your browser. Examples with an output below them were run on Python 3.13, cryptography 50, OpenSSL 3.5 and PyTorch 2.16. This guide teaches defence: test only systems that are yours or that you have written permission to test."

@@ -1,0 +1,44 @@
+- {"t": "Confidentiality", "d": "Only those who should can read it.", "u": "/01_what_to_protect"}
+- {"t": "Integrity", "d": "Nobody can change it without being noticed.", "u": "/01_what_to_protect"}
+- {"t": "Availability", "d": "It is there when it is needed.", "u": "/01_what_to_protect"}
+- {"t": "Control", "d": "Any measure that lowers a risk.", "u": "/01_what_to_protect"}
+- {"t": "Threat model", "d": "A drawing of a system together with a list of what could go wrong at each border.", "u": "/02_threat_modelling"}
+- {"t": "Trust boundary", "d": "A line at which it changes how far you believe what arrives.", "u": "/02_threat_modelling", "a": ["trust boundaries"]}
+- {"t": "Defence in depth", "d": "Several layers of protection that fail for different reasons.", "u": "/03_how_attacks_unfold"}
+- {"t": "Blast radius", "d": "How much is lost if one thing falls into the wrong hands.", "u": "/03_how_attacks_unfold"}
+- {"t": "Hash", "d": "A fingerprint of data with a fixed length. It cannot be turned back.", "u": "/04_hashes", "a": ["hashes"]}
+- {"t": "MAC", "d": "A fingerprint that only those with the key can make and check.", "u": "/04_hashes"}
+- {"t": "Entropy", "d": "How hard something is to guess, measured in bits.", "u": "/13_secrets"}
+- {"t": "Nonce", "d": "A number that is used once with a key.", "u": "/05_encryption"}
+- {"t": "Ciphertext", "d": "The encrypted form of a message.", "u": "/05_encryption"}
+- {"t": "Envelope encryption", "d": "Data is encrypted with a data key, and the data key with a master key.", "u": "/05_encryption"}
+- {"t": "Signature", "d": "Proof that the holder of a private key has approved exactly this data.", "u": "/06_public_keys", "a": ["signatures"]}
+- {"t": "Key exchange", "d": "A way for two parties to agree on a secret while others listen.", "u": "/06_public_keys"}
+- {"t": "ML-KEM", "d": "A key exchange that should withstand quantum computers. The standard is FIPS 203.", "u": "/06_public_keys"}
+- {"t": "Sigstore", "d": "Signing with your ordinary login, short-lived keys and a public log.", "u": "/06_public_keys"}
+- {"t": "Certificate", "d": "A signed statement that a public key belongs to a name.", "u": "/07_tls", "a": ["certificates"]}
+- {"t": "TLS", "d": "The protocol behind the padlock in the browser.", "u": "/07_tls"}
+- {"t": "Salt", "d": "A random addition to each password before hashing, so that equal passwords look different.", "u": "/08_identity"}
+- {"t": "Argon2id", "d": "A hash for passwords that is slow and needs much memory, on purpose.", "u": "/08_identity"}
+- {"t": "Passkey", "d": "A key pair for one website, kept on your device. It replaces the password.", "u": "/08_identity", "a": ["passkeys"]}
+- {"t": "Workload identity", "d": "A program proves who it is through the platform it runs on, without a stored key.", "u": "/08_identity"}
+- {"t": "Least privilege", "d": "Only the rights that are needed, only for as long as they are needed.", "u": "/09_permissions"}
+- {"t": "Confused deputy", "d": "A program with large rights that carries out someone else's wish without checking whose it is.", "u": "/09_permissions"}
+- {"t": "Zero trust", "d": "No request is trusted because of where it comes from.", "u": "/10_networks"}
+- {"t": "SSRF", "d": "Making a server fetch an address that only the server can reach.", "u": "/10_networks"}
+- {"t": "Injection", "d": "Data that is read as a command.", "u": "/11_web"}
+- {"t": "Cross-site scripting", "d": "Foreign text that runs as a program in other people's browsers.", "u": "/11_web"}
+- {"t": "Sandbox", "d": "A place in which a program can do no harm outside.", "u": "/12_containers", "a": ["sandboxes"]}
+- {"t": "Secret manager", "d": "A service that keeps keys, hands them out to those who may have them, and writes it down.", "u": "/13_secrets"}
+- {"t": "Provenance", "d": "Proof of where something comes from and how it was built.", "u": "/14_supply_chain"}
+- {"t": "Cooldown", "d": "Waiting a few days before using a new version.", "u": "/14_supply_chain"}
+- {"t": "SBOM", "d": "A machine-readable list of all parts of a program.", "u": "/14_supply_chain"}
+- {"t": "Pickle", "d": "Python's format for saving objects. Loading one can run code.", "u": "/15_model_files", "a": ["pickles"]}
+- {"t": "safetensors", "d": "A model format with a header and raw numbers, and nothing that runs.", "u": "/15_model_files"}
+- {"t": "Backdoor", "d": "A hidden behaviour that shows only with a certain trigger.", "u": "/16_attacks_on_models"}
+- {"t": "Evasion", "d": "Changing an input so that a model gets it wrong.", "u": "/16_attacks_on_models"}
+- {"t": "Prompt injection", "d": "Text that makes a language model follow somebody else's instructions.", "u": "/17_prompt_injection"}
+- {"t": "Differential privacy", "d": "A promise that the result would look almost the same without any one person.", "u": "/18_privacy"}
+- {"t": "Epsilon", "d": "The strength of that promise. Small is strong.", "u": "/18_privacy"}
+- {"t": "Honeytoken", "d": "Bait: a key or file that nobody has an honest reason to touch.", "u": "/19_noticing", "a": ["honeytokens"]}
+- {"t": "Base-rate fallacy", "d": "Forgetting that for rare events most alarms are false.", "u": "/19_noticing"}

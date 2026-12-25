@@ -1,0 +1,50 @@
+- part: Start here
+  line: 0
+  pages:
+    - { title: Home, url: / }
+    - { title: The Big Picture, url: /big_picture }
+    - { title: "The Film", url: /video }
+    - { title: "The Periodic Table", url: /table }
+- part: Think first
+  line: 1
+  pages:
+    - { n: 1, title: "What are you protecting?", url: /01_what_to_protect, tease: "Not computers. Three properties of the things on them." }
+    - { n: 2, title: Threat modelling, url: /02_threat_modelling, tease: "Four questions and one drawing, before the first line of code." }
+    - { n: 3, title: How attacks unfold, url: /03_how_attacks_unfold, tease: "A chain of ordinary steps, and a chance to break it at each." }
+- part: Locks and keys
+  line: 2
+  pages:
+    - { n: 4, title: Hashes and randomness, url: /04_hashes, tease: "Fingerprints for data, and dice that nobody can predict." }
+    - { n: 5, title: Encryption, url: /05_encryption, tease: "One key, one nonce, one tag. Never your own invention." }
+    - { n: 6, title: Public keys and signatures, url: /06_public_keys, tease: "How strangers agree on a secret, also after quantum computers." }
+    - { n: 7, title: TLS, url: /07_tls, tease: "What happens before the padlock appears." }
+    - { n: 8, title: Passwords and passkeys, url: /08_identity, tease: "Who are you? Three ways to prove it, and the one to prefer." }
+    - { n: 9, title: Permissions, url: /09_permissions, tease: "What may you do? As little as possible, checked every time." }
+- part: The building
+  line: 3
+  pages:
+    - { n: 10, title: Networks, url: /10_networks, tease: "Fewer doors, and no trust in the corridor." }
+    - { n: 11, title: Web applications and APIs, url: /11_web, tease: "Data that turns into commands, and how to stop it." }
+    - { n: 12, title: Hosts and containers, url: /12_containers, tease: "Small images, no root, and nothing more than needed." }
+    - { n: 13, title: Secrets, url: /13_secrets, tease: "Where keys leak, and how not to have any." }
+    - { n: 14, title: The supply chain, url: /14_supply_chain, tease: "You run thousands of lines from people you have never met." }
+- part: Machine learning
+  line: 4
+  pages:
+    - { n: 15, title: Model files, url: /15_model_files, tease: "Some of them are programs. Know which." }
+    - { n: 16, title: Attacks on models, url: /16_attacks_on_models, tease: "Fool it, poison it, copy it, question it. Measured on a small net." }
+    - { n: 17, title: Prompt injection and agents, url: /17_prompt_injection, tease: "The model will be fooled. Build so that it does not matter." }
+    - { n: 18, title: Privacy, url: /18_privacy, tease: "What a model remembers, and how to limit it with a proof." }
+- part: The bad day
+  line: 5
+  pages:
+    - { n: 19, title: Noticing, url: /19_noticing, tease: "Logs, rare events, and the arithmetic of false alarms." }
+    - { n: 20, title: Responding, url: /20_responding, tease: "Six phases, decided before you need them." }
+- part: Reference
+  line: 6
+  pages:
+    - { n: A, title: Checklist for an ML service, url: /a_checklist, tease: "Forty points, sorted by what they cost and what they save." }
+    - { n: B, title: "Names, scores and laws", url: /b_names, tease: "CVE, CVSS, KEV, OWASP, ATLAS, CRA. What each is for." }
+    - { title: All labs, url: /labs }
+    - { title: Glossary, url: /glossary }
+    - { title: Sources & Further Reading, url: /sources }

@@ -1,0 +1,106 @@
+nist-csf: {"title": "NIST Cybersecurity Framework 2.0", "url": "https://www.nist.gov/cyberframework", "by": "NIST", "year": 2024, "kind": "Standards"}
+nist-800-30: {"title": "SP 800-30: guide for conducting risk assessments", "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final", "by": "NIST", "year": 2012, "kind": "Standards"}
+nist-800-61: {"title": "SP 800-61 Rev. 3: incident response recommendations", "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final", "by": "NIST", "year": 2025, "kind": "Standards"}
+nist-800-92: {"title": "SP 800-92: guide to computer security log management", "url": "https://csrc.nist.gov/pubs/sp/800/92/final", "by": "NIST", "year": 2006, "kind": "Standards"}
+nist-800-226: {"title": "SP 800-226: guidelines for evaluating differential privacy guarantees", "url": "https://csrc.nist.gov/pubs/sp/800/226/final", "by": "NIST", "year": 2025, "kind": "Standards"}
+nist-63b: {"title": "SP 800-63B: digital identity guidelines, authentication", "url": "https://pages.nist.gov/800-63-4/sp800-63b.html", "by": "NIST", "year": 2025, "kind": "Standards"}
+nist-gcm: {"title": "SP 800-38D: Galois/Counter Mode", "url": "https://csrc.nist.gov/pubs/sp/800/38/d/final", "by": "NIST", "year": 2007, "kind": "Standards"}
+nist-ir-8547: {"title": "IR 8547: transition to post-quantum cryptography standards", "url": "https://csrc.nist.gov/pubs/ir/8547/ipd", "by": "NIST", "year": 2024, "kind": "Standards"}
+nist-aml: {"title": "AI 100-2: adversarial machine learning, a taxonomy and terminology", "url": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final", "by": "NIST", "year": 2025, "kind": "Standards"}
+fips-180: {"title": "FIPS 180-4: secure hash standard", "url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final", "by": "NIST", "year": 2015, "kind": "Standards"}
+fips-203: {"title": "FIPS 203: ML-KEM", "url": "https://csrc.nist.gov/pubs/fips/203/final", "by": "NIST", "year": 2024, "kind": "Standards"}
+fips-204: {"title": "FIPS 204: ML-DSA", "url": "https://csrc.nist.gov/pubs/fips/204/final", "by": "NIST", "year": 2024, "kind": "Standards"}
+zero-trust: {"title": "SP 800-207: zero trust architecture", "url": "https://csrc.nist.gov/pubs/sp/800/207/final", "by": "NIST", "year": 2020, "kind": "Standards"}
+hmac-rfc: {"title": "RFC 2104: HMAC", "url": "https://www.rfc-editor.org/rfc/rfc2104", "by": "Krawczyk, Bellare and Canetti", "year": 1997, "kind": "Standards"}
+rfc-8032: {"title": "RFC 8032: Ed25519", "url": "https://www.rfc-editor.org/rfc/rfc8032", "by": "Josefsson and Liusvaara", "year": 2017, "kind": "Standards"}
+rfc-8439: {"title": "RFC 8439: ChaCha20 and Poly1305", "url": "https://www.rfc-editor.org/rfc/rfc8439", "by": "Nir and Langley", "year": 2018, "kind": "Standards"}
+rfc-8446: {"title": "RFC 8446: TLS 1.3", "url": "https://www.rfc-editor.org/rfc/rfc8446", "by": "Rescorla", "year": 2018, "kind": "Standards"}
+rfc-8725: {"title": "RFC 8725: JSON Web Token best current practices", "url": "https://www.rfc-editor.org/rfc/rfc8725", "by": "Sheffer, Hardt and Jones", "year": 2020, "kind": "Standards"}
+argon2-rfc: {"title": "RFC 9106: Argon2", "url": "https://www.rfc-editor.org/rfc/rfc9106", "by": "Biryukov and others", "year": 2021, "kind": "Standards"}
+oauth-bcp: {"title": "RFC 9700: OAuth 2.0 security best current practice", "url": "https://www.rfc-editor.org/rfc/rfc9700", "by": "Lodderstedt and others", "year": 2025, "kind": "Standards"}
+webauthn: {"title": "Web Authentication, level 3", "url": "https://www.w3.org/TR/webauthn-3/", "by": "W3C", "year": 2026, "kind": "Standards"}
+csp: {"title": "Content Security Policy level 3", "url": "https://www.w3.org/TR/CSP3/", "by": "W3C", "kind": "Standards"}
+cab-sc081: {"title": "Ballot SC-081v3: reducing certificate validity", "url": "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/", "by": "CA/Browser Forum", "year": 2025, "kind": "Standards"}
+pep-751: {"title": "PEP 751: a file format to record Python dependencies", "url": "https://peps.python.org/pep-0751/", "by": "Cannon", "year": 2025, "kind": "Standards"}
+slsa: {"title": "SLSA: supply-chain levels for software artifacts", "url": "https://slsa.dev/", "by": "OpenSSF", "kind": "Standards"}
+cve: {"title": "CVE program", "url": "https://www.cve.org/", "by": "CVE", "kind": "Catalogues and lists"}
+cvss4: {"title": "CVSS version 4.0", "url": "https://www.first.org/cvss/v4.0/", "by": "FIRST", "year": 2023, "kind": "Catalogues and lists"}
+epss: {"title": "Exploit Prediction Scoring System", "url": "https://www.first.org/epss/", "by": "FIRST", "kind": "Catalogues and lists"}
+kev: {"title": "Known Exploited Vulnerabilities catalog", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", "by": "CISA", "kind": "Catalogues and lists"}
+attack: {"title": "MITRE ATT&CK", "url": "https://attack.mitre.org/", "by": "MITRE", "year": 2026, "kind": "Catalogues and lists"}
+atlas: {"title": "MITRE ATLAS", "url": "https://atlas.mitre.org/", "by": "MITRE", "year": 2026, "kind": "Catalogues and lists"}
+owasp-25: {"title": "OWASP Top 10:2025", "url": "https://owasp.org/Top10/2025/", "by": "OWASP", "year": 2025, "kind": "Catalogues and lists", "note": "Read in the project's repository."}
+owasp-llm-26: {"title": "OWASP GenAI LLM Top 10 2026", "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10", "by": "OWASP", "year": 2026, "kind": "Catalogues and lists"}
+owasp-asi: {"title": "OWASP Top 10 for Agentic Applications", "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/", "by": "OWASP", "year": 2025, "kind": "Catalogues and lists"}
+owasp-cheats: {"title": "OWASP Cheat Sheet Series", "url": "https://cheatsheetseries.owasp.org/", "by": "OWASP", "kind": "Catalogues and lists"}
+owasp-ssrf: {"title": "Server-side request forgery prevention", "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html", "by": "OWASP", "kind": "Catalogues and lists"}
+cis-controls: {"title": "CIS Critical Security Controls 8.1", "url": "https://www.cisecurity.org/controls", "by": "CIS", "year": 2024, "kind": "Catalogues and lists"}
+sigma-rules: {"title": "Sigma: detection rules", "url": "https://github.com/SigmaHQ/sigma", "by": "SigmaHQ", "kind": "Catalogues and lists"}
+dbir-26: {"title": "2026 Data Breach Investigations Report", "url": "https://www.verizon.com/business/resources/reports/dbir/", "by": "Verizon", "year": 2026, "kind": "Reports", "note": "Figures from Verizon's announcement of May 2026 and reports about it."}
+pypi-litellm: {"title": "Incident report: LiteLLM and Telnyx supply-chain attacks, with guidance", "url": "https://blog.pypi.org/posts/2026-04-02-incident-report-litellm-telnyx-supply-chain-attack/", "by": "Larson and Fiedler, PyPI", "year": 2026, "kind": "Reports"}
+npm-shai: {"title": "Widespread supply chain compromise impacting the npm ecosystem", "url": "https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem", "by": "CISA", "year": 2025, "kind": "Reports"}
+helpnet-owasp: {"title": "OWASP 2026 LLM Top 10: “The model will be fooled”", "url": "https://www.helpnetsecurity.com/2026/08/06/owasp-2026-llm-top-10-released/", "by": "Help Net Security", "year": 2026, "kind": "Reports"}
+hf-pickle: {"title": "Pickle scanning on the Hub", "url": "https://huggingface.co/docs/hub/security-pickle", "by": "Hugging Face", "kind": "Reports"}
+gguf-sec: {"title": "llama.cpp security policy", "url": "https://github.com/ggml-org/llama.cpp/blob/master/SECURITY.md", "by": "ggml", "kind": "Reports"}
+cra-reporting: {"title": "Cyber Resilience Act: reporting obligations", "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting", "by": "European Commission", "year": 2026, "kind": "Laws"}
+gdpr: {"title": "General Data Protection Regulation", "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj", "by": "European Union", "year": 2016, "kind": "Laws"}
+shostack-book: {"title": "Threat Modeling: Designing for Security", "url": "https://shostack.org/books/threat-modeling-book", "by": "Shostack", "year": 2014, "kind": "Books"}
+crypto-lib: {"title": "pyca/cryptography", "url": "https://cryptography.io/", "by": "Python Cryptographic Authority", "year": 2026, "kind": "Tools and libraries"}
+dwork-book: {"title": "The algorithmic foundations of differential privacy", "url": "https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf", "by": "Dwork and Roth", "year": 2014, "kind": "Books"}
+sre-postmortem: {"title": "Postmortem culture: learning from failure", "url": "https://sre.google/sre-book/postmortem-culture/", "by": "Google", "year": 2016, "kind": "Books"}
+stride-ms: {"title": "The STRIDE threat model", "url": "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats", "by": "Microsoft", "kind": "Articles"}
+threat-manifesto: {"title": "Threat Modeling Manifesto", "url": "https://www.threatmodelingmanifesto.org/", "by": "Braiterman and others", "year": 2020, "kind": "Articles"}
+latacora: {"title": "Cryptographic right answers", "url": "https://www.latacora.com/blog/2018/04/03/cryptographic-right-answers/", "by": "Latacora", "year": 2018, "kind": "Articles"}
+ecb-penguin: {"title": "Block cipher mode of operation", "url": "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation", "by": "Wikipedia", "kind": "Articles"}
+birthday: {"title": "Birthday attack", "url": "https://en.wikipedia.org/wiki/Birthday_attack", "by": "Wikipedia", "kind": "Articles"}
+swiss-cheese: {"title": "Swiss cheese model", "url": "https://en.wikipedia.org/wiki/Swiss_cheese_model", "by": "Wikipedia, after Reason", "kind": "Articles"}
+cia-origin: {"title": "Information security: the CIA triad", "url": "https://en.wikipedia.org/wiki/Information_security", "by": "Wikipedia", "kind": "Articles"}
+kms-envelope: {"title": "Envelope encryption", "url": "https://cloud.google.com/kms/docs/envelope-encryption", "by": "Google Cloud", "kind": "Articles"}
+letsencrypt: {"title": "Let's Encrypt documentation", "url": "https://letsencrypt.org/docs/", "by": "ISRG", "kind": "Articles"}
+fido-passkeys: {"title": "Passkeys", "url": "https://fidoalliance.org/passkeys/", "by": "FIDO Alliance", "kind": "Articles"}
+docker-sec: {"title": "Docker security", "url": "https://docs.docker.com/engine/security/", "by": "Docker", "kind": "Articles"}
+nsa-k8s: {"title": "Kubernetes hardening guide", "url": "https://media.defense.gov/2022/Aug/29/2003066362/-1/-1/0/CTR_KUBERNETES_HARDENING_GUIDANCE_1.2_20220829.PDF", "by": "NSA and CISA", "year": 2022, "kind": "Articles"}
+ray-docs: {"title": "Ray: security", "url": "https://docs.ray.io/en/latest/ray-security/index.html", "by": "Ray project", "kind": "Articles"}
+gh-secret-scan: {"title": "About secret scanning and push protection", "url": "https://docs.github.com/en/code-security/secret-scanning", "by": "GitHub", "kind": "Articles"}
+pypi-tp: {"title": "Trusted Publishers", "url": "https://docs.pypi.org/trusted-publishers/", "by": "PyPI", "kind": "Articles"}
+willison-trifecta: {"title": "The lethal trifecta for AI agents", "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "by": "Willison", "year": 2025, "kind": "Articles"}
+mcp-sec: {"title": "Model Context Protocol: security best practices", "url": "https://modelcontextprotocol.io/specification/latest/basic/security_best_practices", "by": "MCP project", "kind": "Articles"}
+canary: {"title": "Canarytokens", "url": "https://canarytokens.org/", "by": "Thinkst", "kind": "Tools and libraries"}
+backup-321: {"title": "Data backup options", "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf", "by": "CISA", "kind": "Articles"}
+killchain: {"title": "Intelligence-driven computer network defense: the kill chain", "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/documents/cyber/LM-White-Paper-Intel-Driven-Defense.pdf", "by": "Hutchins, Cloppert and Amin", "year": 2011, "kind": "Papers"}
+saltzer: {"title": "The protection of information in computer systems", "url": "https://doi.org/10.1109/PROC.1975.9939", "by": "Saltzer and Schroeder", "year": 1975, "kind": "Papers"}
+dh-paper: {"title": "New directions in cryptography", "url": "https://doi.org/10.1109/TIT.1976.1055638", "by": "Diffie and Hellman", "year": 1976, "kind": "Papers"}
+shattered: {"title": "The first collision for full SHA-1", "url": "https://shattered.io/", "by": "Stevens and others", "year": 2017, "kind": "Papers"}
+zanzibar: {"title": "Zanzibar: Google's consistent, global authorization system", "url": "https://www.usenix.org/conference/atc19/presentation/pang", "by": "Pang and others", "year": 2019, "kind": "Papers"}
+axelsson: {"title": "The base-rate fallacy and the difficulty of intrusion detection", "url": "https://doi.org/10.1145/357830.357849", "by": "Axelsson", "year": 2000, "kind": "Papers"}
+fgsm: {"title": "Explaining and harnessing adversarial examples", "url": "https://arxiv.org/abs/1412.6572", "by": "Goodfellow, Shlens and Szegedy", "year": 2014, "kind": "Papers"}
+madry: {"title": "Towards deep learning models resistant to adversarial attacks", "url": "https://arxiv.org/abs/1706.06083", "by": "Madry and others", "year": 2017, "kind": "Papers"}
+badnets: {"title": "BadNets: identifying vulnerabilities in the machine learning model supply chain", "url": "https://arxiv.org/abs/1708.06733", "by": "Gu, Dolan-Gavitt and Garg", "year": 2017, "kind": "Papers"}
+carlini-poison: {"title": "Poisoning attacks on LLMs require a near-constant number of poison samples", "url": "https://arxiv.org/abs/2510.07192", "by": "Souly and others", "year": 2025, "kind": "Papers"}
+extraction: {"title": "Stealing machine learning models via prediction APIs", "url": "https://arxiv.org/abs/1609.02943", "by": "Tramèr and others", "year": 2016, "kind": "Papers"}
+membership: {"title": "Membership inference attacks against machine learning models", "url": "https://arxiv.org/abs/1610.05820", "by": "Shokri and others", "year": 2016, "kind": "Papers"}
+carlini-extract: {"title": "Extracting training data from large language models", "url": "https://arxiv.org/abs/2012.07805", "by": "Carlini and others", "year": 2020, "kind": "Papers"}
+greshake: {"title": "Not what you've signed up for: indirect prompt injection", "url": "https://arxiv.org/abs/2302.12173", "by": "Greshake and others", "year": 2023, "kind": "Papers"}
+camel: {"title": "Defeating prompt injections by design", "url": "https://arxiv.org/abs/2503.18813", "by": "Debenedetti and others", "year": 2025, "kind": "Papers"}
+design-patterns-pi: {"title": "Design patterns for securing LLM agents against prompt injections", "url": "https://arxiv.org/abs/2506.08837", "by": "Beurer-Kellner and others", "year": 2025, "kind": "Papers"}
+dp-sgd-paper: {"title": "Deep learning with differential privacy", "url": "https://arxiv.org/abs/1607.00133", "by": "Abadi and others", "year": 2016, "kind": "Papers"}
+sweeney: {"title": "Simple demographics often identify people uniquely", "url": "https://dataprivacylab.org/projects/identifiability/paper1.pdf", "by": "Sweeney", "year": 2000, "kind": "Papers"}
+py-secrets: {"title": "secrets: generate secure random numbers", "url": "https://docs.python.org/3/library/secrets.html", "by": "Python", "kind": "Tools and libraries"}
+py-sqlite: {"title": "sqlite3: using placeholders", "url": "https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries", "by": "Python", "kind": "Tools and libraries"}
+py-subprocess: {"title": "subprocess: security considerations", "url": "https://docs.python.org/3/library/subprocess.html#security-considerations", "by": "Python", "kind": "Tools and libraries"}
+py-pickle: {"title": "pickle", "url": "https://docs.python.org/3/library/pickle.html", "by": "Python", "kind": "Tools and libraries"}
+blake3: {"title": "BLAKE3", "url": "https://github.com/BLAKE3-team/BLAKE3", "by": "O'Connor and others", "kind": "Tools and libraries"}
+openssl-35: {"title": "OpenSSL 3.5 release notes", "url": "https://github.com/openssl/openssl/blob/openssl-3.5/NEWS.md", "by": "OpenSSL", "year": 2025, "kind": "Tools and libraries"}
+sigstore: {"title": "Sigstore", "url": "https://www.sigstore.dev/", "by": "OpenSSF", "kind": "Tools and libraries"}
+cedar: {"title": "Cedar policy language", "url": "https://www.cedarpolicy.com/", "by": "Amazon", "kind": "Tools and libraries"}
+wireguard: {"title": "WireGuard", "url": "https://www.wireguard.com/", "by": "Donenfeld", "kind": "Tools and libraries"}
+gvisor: {"title": "gVisor", "url": "https://gvisor.dev/", "by": "Google", "kind": "Tools and libraries"}
+slim-images: {"title": "Distroless container images", "url": "https://github.com/GoogleContainerTools/distroless", "by": "Google", "kind": "Tools and libraries"}
+vault: {"title": "OpenBao", "url": "https://openbao.org/", "by": "OpenBao project", "kind": "Tools and libraries"}
+openssf-scorecard: {"title": "OpenSSF Scorecard", "url": "https://github.com/ossf/scorecard", "by": "OpenSSF", "kind": "Tools and libraries"}
+uv-docs: {"title": "uv: dependency cooldowns", "url": "https://docs.astral.sh/uv/concepts/resolution/", "by": "Astral", "year": 2026, "kind": "Tools and libraries"}
+safetensors: {"title": "safetensors", "url": "https://github.com/huggingface/safetensors", "by": "Hugging Face", "kind": "Tools and libraries"}
+pt-load: {"title": "torch.load", "url": "https://docs.pytorch.org/docs/stable/generated/torch.load.html", "by": "PyTorch", "kind": "Tools and libraries"}
+fickling: {"title": "Fickling", "url": "https://github.com/trailofbits/fickling", "by": "Trail of Bits", "kind": "Tools and libraries"}
+picklescan: {"title": "picklescan", "url": "https://github.com/mmaitre314/picklescan", "by": "Maitre", "kind": "Tools and libraries"}
+opacus: {"title": "Opacus", "url": "https://github.com/pytorch/opacus", "by": "Meta", "kind": "Tools and libraries"}

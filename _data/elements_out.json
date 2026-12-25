@@ -1,0 +1,21 @@
+{
+ "Ri": "expected loss per year: 20000.0",
+ "Dd": "0.8% get past three layers of 80%",
+ "Sh": "0d2fd9ad80f9aa39f57f097556320b81",
+ "Hm": "False",
+ "Rn": "43 characters, 256 bits",
+ "Pr": "True",
+ "Ae": "b'weights'",
+ "Kx": "True",
+ "Mk": "True 1088 bytes",
+ "Tl": "TLSv1_2 CERT_REQUIRED True",
+ "Pw": "$argon2id$v=19$m=65536,t=3,p=4$ True",
+ "Jw": "ann",
+ "Sf": "[False, False, True]",
+ "Pa": "(\"x' OR '1'='1\",)",
+ "Xs": "&lt;script&gt;steal()&lt;/script&gt;",
+ "Ss": "['AKIAIOSFODNN7EXAMPLE']",
+ "Pi": "['STACK_GLOBAL', 'MEMOIZE', 'STOP']",
+ "Sa": "b'{\"w\":{\"dtype\":\"F32\",\"shape\":[2],'",
+ "Al": "[True, False]"
+}
