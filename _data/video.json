@@ -1,0 +1,56 @@
+{
+ "title": "Two hours and thirty-two minutes",
+ "seconds": 207,
+ "scenes": [
+  {
+   "start": 0.0,
+   "h": "One of these is different",
+   "text": "Every project stands on other people's code. Install one popular library, and you get dozens of packages by people you've never met. On the twenty-fourth of March, twenty twenty-six, one of them was poisoned, for two hours and thirty-two minutes. This is how that happened, and what would have stopped it."
+  },
+  {
+   "start": 20.69,
+   "h": "The package",
+   "text": "The package is called LiteLLM. It lets a program talk to many different language models, and it's everywhere. Think about what a program like that has lying around. Keys. For every model provider you pay. And nobody broke into the package itself. It started somewhere else, five days earlier."
+  },
+  {
+   "start": 42.99,
+   "h": "The first domino",
+   "text": "First, attackers got into a security scanner. A tool that is supposed to find holes. LiteLLM's build pipeline ran that scanner, and it wasn't pinned. So it quietly fetched the bad version. The scanner ran right next to the publishing token, and took it. With that token, anyone can publish a new version under the real name."
+  },
+  {
+   "start": 66.99,
+   "h": "The clock is running",
+   "text": "On the twenty-fourth, false versions appear on the Python Package Index. The name is right. The page is right. The code collects passwords and keys. Two hours and thirty-two minutes later, they're gone again. In that time they were downloaded a hundred and nineteen thousand times. Because almost half of all installs simply take the newest version, whatever it is."
+  },
+  {
+   "start": 91.54,
+   "h": "Defence one, pin",
+   "text": "So what would have helped? First, a lock file. It names every package, every version, and the hash of every file. An update is then a decision that somebody makes. Not something that happens to you at night. Two commands, and you're done."
+  },
+  {
+   "start": 109.27,
+   "h": "Defence two, wait",
+   "text": "Second, patience. Bad versions are usually found within hours, because scanners and early users trip over them. So don't be the early user. Tell your installer to ignore anything younger than three days. This one line would have been enough."
+  },
+  {
+   "start": 126.04,
+   "h": "Defence three, no token to steal",
+   "text": "Third, for everyone who publishes. The best token is the one that doesn't exist. With trusted publishing, the platform itself vouches for your build, for a few minutes, and there's nothing left to steal. The package also gets a signature that says where it was built. Like a seal on a letter."
+  },
+  {
+   "start": 146.16,
+   "h": "Defence four, bait",
+   "text": "And fourth, my favorite, because it's nearly free. Among all your real keys, leave one that opens nothing. And tell nobody. If it's ever used, you know that somebody is inside. There's no innocent reason to touch it. It's called a honeytoken."
+  },
+  {
+   "start": 163.45,
+   "h": "If it was you",
+   "text": "And what if you had installed it? Then every key on that machine counts as stolen. Not maybe. Replace the keys first. Copy the logs, then clean up. And write down what you did. In that order. Most people clean up first, and wipe the evidence."
+  },
+  {
+   "start": 183.58,
+   "h": "The boring answer",
+   "text": "No genius was needed here, on either side. A pinned scanner, a lock file, three days of patience. Any one of these would have broken the chain. The guide has a checklist, and its first ten points take one afternoon. Do them before your two hours and thirty-two minutes. Thanks for watching."
+  }
+ ]
+}

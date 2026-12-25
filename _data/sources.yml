@@ -104,3 +104,7 @@ pt-load: {"title": "torch.load", "url": "https://docs.pytorch.org/docs/stable/ge
 fickling: {"title": "Fickling", "url": "https://github.com/trailofbits/fickling", "by": "Trail of Bits", "kind": "Tools and libraries"}
 picklescan: {"title": "picklescan", "url": "https://github.com/mmaitre314/picklescan", "by": "Maitre", "kind": "Tools and libraries"}
 opacus: {"title": "Opacus", "url": "https://github.com/pytorch/opacus", "by": "Meta", "kind": "Tools and libraries"}
+pocket-tts: {"title": "Pocket TTS, the voice of the film", "url": "https://github.com/kyutai-labs/pocket-tts", "by": "Kyutai", "year": 2026, "kind": "The film", "note": "Speech model, weights under CC BY 4.0."}
+tts-voices: {"title": "Voices for the speech model: Bill Boerst", "url": "https://huggingface.co/kyutai/tts-voices", "by": "Kyutai", "kind": "The film", "note": "The recording of the reader is in the public domain."}
+blender: {"title": "Blender, with the Cycles renderer", "url": "https://www.blender.org/", "by": "Blender Foundation", "kind": "The film"}
+ffmpeg: {"title": "FFmpeg", "url": "https://ffmpeg.org/", "kind": "The film"}

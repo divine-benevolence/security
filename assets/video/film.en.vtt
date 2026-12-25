@@ -1,0 +1,169 @@
+WEBVTT
+
+00:00:01.300 --> 00:00:03.580
+Every project stands on other people's code.
+
+00:00:04.520 --> 00:00:08.930
+Install one popular library, and you get dozens of packages by people you've
+
+00:00:08.930 --> 00:00:09.510
+never met.
+
+00:00:10.070 --> 00:00:14.387
+On the twenty-fourth of March, twenty twenty-six, one of them was poisoned, for
+
+00:00:14.387 --> 00:00:16.190
+two hours and thirty-two minutes.
+
+00:00:16.870 --> 00:00:19.789
+This is how that happened, and what would have stopped it.
+
+00:00:21.389 --> 00:00:26.959
+The package is called LiteLLM. It lets a program talk to many different language
+
+00:00:26.959 --> 00:00:28.909
+models, and it's everywhere.
+
+00:00:30.399 --> 00:00:34.967
+Think about what a program like that has lying around. Keys. For every model
+
+00:00:34.967 --> 00:00:35.989
+provider you pay.
+
+00:00:36.799 --> 00:00:41.601
+And nobody broke into the package itself. It started somewhere else, five days
+
+00:00:41.601 --> 00:00:42.094
+earlier.
+
+00:00:43.694 --> 00:00:48.861
+First, attackers got into a security scanner. A tool that is supposed to find
+
+00:00:48.861 --> 00:00:49.264
+holes.
+
+00:00:49.984 --> 00:00:55.115
+LiteLLM's build pipeline ran that scanner, and it wasn't pinned. So it quietly
+
+00:00:55.115 --> 00:00:56.694
+fetched the bad version.
+
+00:00:56.764 --> 00:01:01.154
+The scanner ran right next to the publishing token, and took it.
+
+00:01:02.074 --> 00:01:06.092
+With that token, anyone can publish a new version under the real name.
+
+00:01:07.692 --> 00:01:11.632
+On the twenty-fourth, false versions appear on the Python Package Index.
+
+00:01:12.382 --> 00:01:17.892
+The name is right. The page is right. The code collects passwords and keys.
+
+00:01:18.582 --> 00:01:21.262
+Two hours and thirty-two minutes later, they're gone again.
+
+00:01:22.102 --> 00:01:25.372
+In that time they were downloaded a hundred and nineteen thousand times.
+
+00:01:26.062 --> 00:01:30.469
+Because almost half of all installs simply take the newest version, whatever it
+
+00:01:30.469 --> 00:01:30.636
+is.
+
+00:01:32.236 --> 00:01:33.056
+So what would have helped?
+
+00:01:33.906 --> 00:01:39.845
+First, a lock file. It names every package, every version, and the hash of every
+
+00:01:39.845 --> 00:01:40.216
+file.
+
+00:01:41.206 --> 00:01:45.156
+An update is then a decision that somebody makes. Not something that happens to
+
+00:01:45.156 --> 00:01:45.806
+you at night.
+
+00:01:46.726 --> 00:01:48.369
+Two commands, and you're done.
+
+00:01:49.969 --> 00:01:51.369
+Second, patience.
+
+00:01:52.149 --> 00:01:56.476
+Bad versions are usually found within hours, because scanners and early users
+
+00:01:56.476 --> 00:01:57.319
+trip over them.
+
+00:01:57.989 --> 00:02:02.281
+So don't be the early user. Tell your installer to ignore anything younger than
+
+00:02:02.281 --> 00:02:02.879
+three days.
+
+00:02:03.629 --> 00:02:05.144
+This one line would have been enough.
+
+00:02:06.744 --> 00:02:11.964
+Third, for everyone who publishes. The best token is the one that doesn't exist.
+
+00:02:12.604 --> 00:02:17.155
+With trusted publishing, the platform itself vouches for your build, for a few
+
+00:02:17.155 --> 00:02:19.664
+minutes, and there's nothing left to steal.
+
+00:02:20.324 --> 00:02:24.863
+The package also gets a signature that says where it was built. Like a seal on a
+
+00:02:24.863 --> 00:02:25.261
+letter.
+
+00:02:26.860 --> 00:02:29.520
+And fourth, my favorite, because it's nearly free.
+
+00:02:30.350 --> 00:02:34.690
+Among all your real keys, leave one that opens nothing. And tell nobody.
+
+00:02:35.150 --> 00:02:39.638
+If it's ever used, you know that somebody is inside. There's no innocent reason
+
+00:02:39.638 --> 00:02:40.320
+to touch it.
+
+00:02:41.270 --> 00:02:42.549
+It's called a honeytoken.
+
+00:02:44.149 --> 00:02:45.499
+And what if you had installed it?
+
+00:02:46.589 --> 00:02:50.779
+Then every key on that machine counts as stolen. Not maybe.
+
+00:02:51.679 --> 00:02:57.639
+Replace the keys first. Copy the logs, then clean up. And write down what you
+
+00:02:57.639 --> 00:02:57.949
+did.
+
+00:02:58.649 --> 00:03:02.684
+In that order. Most people clean up first, and wipe the evidence.
+
+00:03:04.284 --> 00:03:06.684
+No genius was needed here, on either side.
+
+00:03:07.534 --> 00:03:12.520
+A pinned scanner, a lock file, three days of patience. Any one of these would
+
+00:03:12.520 --> 00:03:13.944
+have broken the chain.
+
+00:03:14.604 --> 00:03:18.614
+The guide has a checklist, and its first ten points take one afternoon.
+
+00:03:19.334 --> 00:03:23.674
+Do them before your two hours and thirty-two minutes. Thanks for watching.

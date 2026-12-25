@@ -1,0 +1,40 @@
+title: Two hours and thirty-two minutes
+voice: bill_boerst
+pace: 0.94
+look: { bg: "#2A0F1B", ink: "#FBEFF2", dim: "#C9A3B0", acc: "#F0B9A0", good: "#7FD6B0", bad: "#FF7E93", panel: "#3D1828", head: "Zilla Slab", mono: "Fira Code" }
+scenes:
+  - h: One of these is different
+    shot: crates
+    say: ["Every project stands on other people's code.", "Install one popular library, and you get dozens of packages by people you've never met.", "On the twenty-fourth of March, twenty twenty-six, one of them was poisoned, for two hours and thirty-two minutes.", "This is how that happened, and what would have stopped it."]
+    show: [{ at: 2, title: "2 hours, 32 minutes", s: "A true story about one Python package" }]
+  - h: The package
+    say: ["The package is called LiteLLM. It lets a program talk to many different language models, and it's everywhere.", "Think about what a program like that has lying around. Keys. For every model provider you pay.", "And nobody broke into the package itself. It started somewhere else, five days earlier."]
+    show: [{ at: 0, code: "pip install litellm" }, { at: 1, list: ["OPENAI_API_KEY", "AWS_SECRET_ACCESS_KEY", "HF_TOKEN", "DATABASE_URL"] }]
+  - h: The first domino
+    shot: dominoes
+    say: ["First, attackers got into a security scanner. A tool that is supposed to find holes.", "LiteLLM's build pipeline ran that scanner, and it wasn't pinned. So it quietly fetched the bad version.", "The scanner ran right next to the publishing token, and took it.", "With that token, anyone can publish a new version under the real name."]
+    show: [{ at: 0, big: "19 March", s: "a scanner is compromised" }, { at: 2, big: "The token", s: "is stolen from the pipeline" }]
+  - h: The clock is running
+    say: ["On the twenty-fourth, false versions appear on the Python Package Index.", "The name is right. The page is right. The code collects passwords and keys.", "Two hours and thirty-two minutes later, they're gone again.", "In that time they were downloaded a hundred and nineteen thousand times.", "Because almost half of all installs simply take the newest version, whatever it is."]
+    show: [{ at: 0, list: ["19 March: a security scanner is compromised", "24 March: false versions on PyPI"] }, { at: 2, big: "2 h 32 min", s: "until they are removed" }, { at: 3, big: "119,000", s: "downloads in that time", c: bad }]
+  - h: Defence one, pin
+    say: ["So what would have helped?", "First, a lock file. It names every package, every version, and the hash of every file.", "An update is then a decision that somebody makes. Not something that happens to you at night.", "Two commands, and you're done."]
+    show: [{ at: 1, code: "uv lock            # every package, version and hash\nuv sync --locked   # exactly that, or fail" }]
+  - h: Defence two, wait
+    say: ["Second, patience.", "Bad versions are usually found within hours, because scanners and early users trip over them.", "So don't be the early user. Tell your installer to ignore anything younger than three days.", "This one line would have been enough."]
+    show: [{ at: 2, code: "[tool.uv]\nexclude-newer = \"P3D\"     # nothing younger than three days", hl: [1] }]
+  - h: Defence three, no token to steal
+    shot: seal
+    say: ["Third, for everyone who publishes. The best token is the one that doesn't exist.", "With trusted publishing, the platform itself vouches for your build, for a few minutes, and there's nothing left to steal.", "The package also gets a signature that says where it was built. Like a seal on a letter."]
+    show: [{ at: 1, big: "Minutes", s: "is how long the pass is valid" }]
+  - h: Defence four, bait
+    shot: keys
+    say: ["And fourth, my favorite, because it's nearly free.", "Among all your real keys, leave one that opens nothing. And tell nobody.", "If it's ever used, you know that somebody is inside. There's no innocent reason to touch it.", "It's called a honeytoken."]
+    show: [{ at: 1, big: "One false key", s: "and an alarm that is almost never wrong" }]
+  - h: If it was you
+    say: ["And what if you had installed it?", "Then every key on that machine counts as stolen. Not maybe.", "Replace the keys first. Copy the logs, then clean up. And write down what you did.", "In that order. Most people clean up first, and wipe the evidence."]
+    show: [{ at: 1, list: ["1  Replace every key"] }, { at: 2, list: ["1  Replace every key", "2  Copy the logs", "3  Clean up", "4  Write it down"] }]
+  - h: The boring answer
+    shot: vault
+    say: ["No genius was needed here, on either side.", "A pinned scanner, a lock file, three days of patience. Any one of these would have broken the chain.", "The guide has a checklist, and its first ten points take one afternoon.", "Do them before your two hours and thirty-two minutes. Thanks for watching."]
+    show: [{ at: 2, title: "Security, the guide", s: "divine-benevolence.github.io/security" }]
