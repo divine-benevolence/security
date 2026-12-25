@@ -42,13 +42,13 @@ First, attackers got into a security scanner. A tool that is supposed to find
 00:00:48.861 --> 00:00:49.264
 holes.
 
-00:00:49.984 --> 00:00:55.115
+00:00:49.984 --> 00:00:55.803
 LiteLLM's build pipeline ran that scanner, and it wasn't pinned. So it quietly
 
-00:00:55.115 --> 00:00:56.694
+00:00:55.803 --> 00:00:57.594
 fetched the bad version.
 
-00:00:56.764 --> 00:01:01.154
+00:00:58.154 --> 00:01:01.154
 The scanner ran right next to the publishing token, and took it.
 
 00:01:02.074 --> 00:01:06.092
@@ -90,13 +90,13 @@ you at night.
 00:01:46.726 --> 00:01:48.369
 Two commands, and you're done.
 
-00:01:49.969 --> 00:01:51.369
+00:01:49.969 --> 00:01:50.439
 Second, patience.
 
-00:01:52.149 --> 00:01:56.476
+00:01:50.819 --> 00:01:56.259
 Bad versions are usually found within hours, because scanners and early users
 
-00:01:56.476 --> 00:01:57.319
+00:01:56.259 --> 00:01:57.319
 trip over them.
 
 00:01:57.989 --> 00:02:02.281
@@ -124,7 +124,7 @@ The package also gets a signature that says where it was built. Like a seal on a
 letter.
 
 00:02:26.860 --> 00:02:29.520
-And fourth, my favorite, because it's nearly free.
+And fourth, my favourite, because it's nearly free.
 
 00:02:30.350 --> 00:02:34.690
 Among all your real keys, leave one that opens nothing. And tell nobody.

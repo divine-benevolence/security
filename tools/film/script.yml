@@ -1,10 +1,12 @@
 title: Two hours and thirty-two minutes
 voice: bill_boerst
 pace: 0.94
+poster: 13.2
 look: { bg: "#2A0F1B", ink: "#FBEFF2", dim: "#C9A3B0", acc: "#F0B9A0", good: "#7FD6B0", bad: "#FF7E93", panel: "#3D1828", head: "Zilla Slab", mono: "Fira Code" }
 scenes:
   - h: One of these is different
     shot: crates
+    play: swing
     say: ["Every project stands on other people's code.", "Install one popular library, and you get dozens of packages by people you've never met.", "On the twenty-fourth of March, twenty twenty-six, one of them was poisoned, for two hours and thirty-two minutes.", "This is how that happened, and what would have stopped it."]
     show: [{ at: 2, title: "2 hours, 32 minutes", s: "A true story about one Python package" }]
   - h: The package
@@ -29,11 +31,12 @@ scenes:
     show: [{ at: 1, big: "Minutes", s: "is how long the pass is valid" }]
   - h: Defence four, bait
     shot: keys
-    say: ["And fourth, my favorite, because it's nearly free.", "Among all your real keys, leave one that opens nothing. And tell nobody.", "If it's ever used, you know that somebody is inside. There's no innocent reason to touch it.", "It's called a honeytoken."]
+    play: swing
+    say: ["And fourth, my favourite, because it's nearly free.", "Among all your real keys, leave one that opens nothing. And tell nobody.", "If it's ever used, you know that somebody is inside. There's no innocent reason to touch it.", "It's called a honeytoken."]
     show: [{ at: 1, big: "One false key", s: "and an alarm that is almost never wrong" }]
   - h: If it was you
     say: ["And what if you had installed it?", "Then every key on that machine counts as stolen. Not maybe.", "Replace the keys first. Copy the logs, then clean up. And write down what you did.", "In that order. Most people clean up first, and wipe the evidence."]
-    show: [{ at: 1, list: ["1  Replace every key"] }, { at: 2, list: ["1  Replace every key", "2  Copy the logs", "3  Clean up", "4  Write it down"] }]
+    show: [{ at: 1, list: ["Replace every key"] }, { at: 2, list: ["Replace every key", "Copy the logs", "Clean up", "Write it down"] }]
   - h: The boring answer
     shot: vault
     say: ["No genius was needed here, on either side.", "A pinned scanner, a lock file, three days of patience. Any one of these would have broken the chain.", "The guide has a checklist, and its first ten points take one afternoon.", "Do them before your two hours and thirty-two minutes. Thanks for watching."]
