@@ -31,11 +31,11 @@ t = time.perf_counter()
 for i in range(200_000): hashlib.sha256(b"password%d" % i).digest()
 fast = 200_000 / (time.perf_counter() - t)
 ph = argon2.PasswordHasher(); t = time.perf_counter(); h = ph.hash("correct horse battery staple"); slow = time.perf_counter() - t
-print(f"SHA-256 : {fast:12,.0f} guesses per second on one core (a graphics card does billions)")
-print(f"Argon2id: {1 / slow:12,.0f} guesses per second on this machine, with {ph.memory_cost // 1024} MB each")
+print(f"SHA-256 : {fast:12.0f} guesses per second on one core (a graphics card does billions)")
+print(f"Argon2id: {1 / slow:12.0f} guesses per second on this machine, with {ph.memory_cost // 1024} MB each")
 ```
 ```text
-SHA-256 :    1,431,030 guesses per second on one core (a graphics card does billions)
+SHA-256 :      1431030 guesses per second on one core (a graphics card does billions)
 Argon2id:           12 guesses per second on this machine, with 64 MB each
 ```
 

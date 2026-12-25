@@ -48,6 +48,7 @@ src: [cis-controls, nist-csf, owasp-25, owasp-llm-26, slsa]
 21. A test per endpoint in which the wrong user asks.
 22. Logs in another place, without secrets, with a date for deletion.
 23. Two honeytokens.
+{: start="11"}
 
 ## Quarter one
 
@@ -61,6 +62,7 @@ src: [cis-controls, nist-csf, owasp-25, owasp-llm-26, slsa]
 31. Training data searched for keys, personal data and duplicates.
 32. A plan for incidents on one page, and a drill.
 33. A list of ingredients (SBOM) for each release.
+{: start="24"}
 
 ## Then
 
@@ -71,3 +73,4 @@ src: [cis-controls, nist-csf, owasp-25, owasp-llm-26, slsa]
 38. Reward for reports of weaknesses.
 39. Exercises with the supplier who worries you most.
 40. Go through this list again.
+{: start="34"}
